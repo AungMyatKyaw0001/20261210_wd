@@ -11,7 +11,7 @@ body {
   font-family: "Inter", sans-serif; /* 文字フォント */
   font-size: 16px; /* 文字サイズ */
   line-height: 24px; /* 行間 */
-  color: #000; /* 文字色 */
+  color: #fff; /* 文字色 */
 }
 
 /***** Header *****/
