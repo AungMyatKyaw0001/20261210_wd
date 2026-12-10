@@ -1,0 +1,29 @@
+Here is all the text extracted from the image:
+
+### Header
+
+* Interior Style
+* コンセプト
+* 施工事例
+
+### Hero / Intro Section
+
+* 理想の空間を彩るホームデコレーション
+* お気に入りのインテリア、心地よいデコレーションで、日々の暮らしをもっと豊かに。あなたらしい、温もりある空間づくりをご提案します。
+
+### Service Section
+
+* Service
+* サービス紹介
+* 私たちは、お客様のご要望に合わせたインテリアコーディネートとスタイリングをご提案します。
+* 暮らしを豊かにするインテリア、心地よい、温かい空間づくりをお手伝いします。
+* お客様のライフスタイルに合わせた提案を行っています。
+
+### Works Section
+
+* Works
+* 施工事例
+
+### Footer
+
+* © Interior Style
